@@ -1,0 +1,8 @@
+torch>=2.2
+numpy>=1.24
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27
+onnx>=1.15
+onnxruntime>=1.17
+onnxscript>=0.1
